@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+    <html lang="ru">
+    <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>KOSTA GPT</title>
+      <style>
+        body {margin:0; font-family: Arial, sans-serif; background: linear-gradient(180deg, #020617, #0f172a); color:#fff; text-align:center;}
+        header {padding: 30px; font-size: 32px; font-weight:bold;}
+        .card {background:#020617; border-radius:15px; padding:20px; margin:15px;}
+        .card h2 {margin-top:0;}
+        .btn {display:inline-block; margin:20px; padding:14px 22px; background:#22c55e; color:#000; border-radius:12px; text-decoration:none; font-weight:bold;}
+      </style>
+    </head>
+    <body>
+      <header>🤖 KOSTA GPT</header>
+      <div class="card">
+        <h2>Что такое KOSTA GPT?</h2>
+        <p>Умный AI-помощник для идей, текстов, сценариев и обучения.</p>
+      </div>
+      <div class="card">
+        <h2>Преимущества</h2>
+        <ul style="list-style:none; padding:0; text-align:left; display:inline-block;">
+          <li>⚡ Быстрые ответы</li>
+          <li>📚 Помощь в учёбе</li>
+          <li>✍ Создание текстов и идей</li>
+          <li>💡 Простое и удобное приложение</li>
+        </ul>
+      </div>
+      <a class="btn" href="https://www.webintoapp.com/store/1043610" target="_blank">⬇ Скачать KOSTA GPT</a>
+    </body>
+    </html>
+  '
+  style="width:100%; height:600px; border:1px solid #000;">
+</iframe>
